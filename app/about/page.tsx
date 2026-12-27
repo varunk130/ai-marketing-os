@@ -97,7 +97,7 @@ export default function AboutPage() {
                 className="text-foreground underline decoration-border-strong underline-offset-4 transition-colors hover:decoration-violet"
               >
                 Varun Kulkarni
-              </a>{" "} - AI Builder at Microsoft, Forbes Tech Council member, and author
+              </a>{" "} - Applied AI Product and GTM Partnerships Lead at Meta, Forbes Tech Council member, and author
               of a portfolio of AI agent and skill libraries spanning product,
               GTM, UX, and decision-making.
             </p>
